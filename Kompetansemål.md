@@ -1,5 +1,3 @@
-# Kompetansemål 
-
 ## Grunnleggende programmering
 
 _Mål for opplæringen er at eleven skal kunne_
