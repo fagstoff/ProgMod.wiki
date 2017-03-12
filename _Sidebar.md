@@ -1,4 +1,4 @@
 * [Hjem](https://github.com/fagstoff/ProgMod/wiki)
-* [Om faget]()
+* [Om faget](https://github.com/fagstoff/ProgMod/wiki/Om-faget)
 * [Veiledninger]()
-* [php-ressurser]()
+* [php-ressurser](https://github.com/fagstoff/ProgMod/wiki/Eksterne-ressurser)
