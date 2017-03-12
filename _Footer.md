@@ -1,1 +1,1 @@
-Creative Commons - BY - Bitjungle & Fuzzbin - 2017
+Creative Commons - BY SA - Bitjungle & Fuzzbin - 2017
