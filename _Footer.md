@@ -1,1 +1,1 @@
-[Creative Commons - BY SA](https://creativecommons.org/licenses/by-sa/4.0/) - [Bitjungle](https://github.com/bitjungle) & [Fuzzbin](https://github.com/fuzzbin) - 2017
+[Creative Commons - BY SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) - [Bitjungle](https://github.com/bitjungle) & [Fuzzbin](https://github.com/fuzzbin) - 2017
