@@ -2,4 +2,4 @@
 * [Hjem](https://github.com/fagstoff/ProgMod/wiki)
 * [Om faget](https://github.com/fagstoff/ProgMod/wiki/Om-faget)
 * [Veiledninger]()
-* [php-ressurser](https://github.com/fagstoff/ProgMod/wiki/Eksterne-ressurser)
+* [python-ressurser](https://github.com/fagstoff/ProgMod/wiki/Eksterne-ressurser)
