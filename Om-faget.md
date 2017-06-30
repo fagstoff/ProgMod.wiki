@@ -1,3 +1,4 @@
+# Læreplan
 * [Formål](https://github.com/fagstoff/ProgMod/blob/master/Læreplan/formål.md)
 * [Struktur](https://github.com/fagstoff/ProgMod/blob/master/L%C3%A6replan/struktur.md)
 * [Hovedområder](https://github.com/fagstoff/ProgMod/blob/master/Læreplan/hovedområder.md)
