@@ -15,8 +15,8 @@
 # November
 * [Differensialligninger](https://github.com/fagstoff/ProgMod/blob/master/Fagtekster/Notebooks/diffligning.ipynb)
 * [Eulers metode](https://github.com/fagstoff/ProgMod/blob/master/Fagtekster/Notebooks/Euler.ipynb)
+* [Tankmodell 1](https://github.com/fagstoff/ProgMod/blob/master/Fagtekster/Notebooks/tankmodell1.ipynb)
 
 # Desember
-* [Tankmodell 1](https://github.com/fagstoff/ProgMod/blob/master/Fagtekster/Notebooks/tankmodell1.ipynb)
 * [Tankmodell 2](https://github.com/fagstoff/ProgMod/blob/master/Fagtekster/Notebooks/tankmodell2.ipynb)
 * [Tankmodell 3](https://github.com/fagstoff/ProgMod/blob/master/Fagtekster/Notebooks/tankmodell3.ipynb)
