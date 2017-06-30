@@ -9,7 +9,7 @@
 * [Lag et enkelt spill](https://github.com/fagstoff/ProgMod/blob/master/Fagtekster/Notebooks/Lag%20et%20enkelt%20spill.ipynb)
 
 # Oktober
-* ???
+* [Plotting](https://github.com/fagstoff/ProgMod/blob/master/Fagtekster/Notebooks/Enkel-graf.ipynb)
 * ???
 * ???
 
