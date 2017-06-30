@@ -1,9 +1,0 @@
-Grunnleggende ferdigheter er integrert i kompetansemålene der hvor de bidrar til utvikling av og er en del av fagkompetansen. I programmering og modellering forstås grunnleggende ferdigheter slik:
-
-_Å kunne uttrykke seg muntlig og skriftlig_ i programmering og modellering innebærer å formulere algoritmer og tankegangen bak disse og sette ord på ideer og hypoteser. Det vil si å stille spørsmål, delta i samtaler og drøftinger av matematiske situasjoner og problemer og argumentere for egne løsningsmetoder. Det vil også si å kommentere programmer på en hensiktsmessig måte, samt å dokumentere eget arbeid gjennom rapporter.
- 
-_Å kunne lese_ i programmering og modellering innebærer å trekke matematisk relevant informasjon ut av et problem. Det betyr å forstå matematiske symboluttrykk og logiske resonnementer og kunne omformulere dem til programmeringskode. Det vil også si å forstå og tolke organisert visuell informasjon, som tabeller, diagrammer, grafer og geometriske figurer, både i oppgaver og i programmer.
-
-_Å kunne regne_ i programmering og modellering går ut på å kunne regne ut matematiske problemer ved hjelp av numeriske metoder. Samtidig innebærer det å kunne sammenlikne numeriske med analytiske løsninger, og vurdere gyldigheten av disse løsningene.
-
-_Å kunne bruke digitale verktøy_ i programmering og modellering innebærer å bruke digitale verktøy, spesielt programmeringsspråk, til omfattende beregninger og visualisering. Det innebærer også å hente, bearbeide og presentere matematisk informasjon i elektronisk form. I tillegg vil det si å vurdere verktøyets hensiktsmessighet, muligheter og begrensninger.
