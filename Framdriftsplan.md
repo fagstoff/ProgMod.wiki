@@ -10,13 +10,13 @@
 
 # Oktober
 * [Plotting](https://github.com/fagstoff/ProgMod/blob/master/Fagtekster/Notebooks/Enkel-graf.ipynb)
+* [Tankmodell 0](https://github.com/fagstoff/ProgMod/blob/master/Fagtekster/Notebooks/tankmodell0.ipynb)
+
+# November
 * [Differensialligninger](https://github.com/fagstoff/ProgMod/blob/master/Fagtekster/Notebooks/diffligning.ipynb)
 * [Eulers metode](https://github.com/fagstoff/ProgMod/blob/master/Fagtekster/Notebooks/Euler.ipynb)
 
-# November
-* tankmodell 0
-* tankmodell 1
-
 # Desember
-* tankmodell 2
-* tankmodell 3
+* [Tankmodell 1](https://github.com/fagstoff/ProgMod/blob/master/Fagtekster/Notebooks/tankmodell1.ipynb)
+* [Tankmodell 2](https://github.com/fagstoff/ProgMod/blob/master/Fagtekster/Notebooks/tankmodell2.ipynb)
+* [Tankmodell 3](https://github.com/fagstoff/ProgMod/blob/master/Fagtekster/Notebooks/tankmodell3.ipynb)
