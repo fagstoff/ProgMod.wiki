@@ -4,6 +4,7 @@ På denne siden finner du en liste over eksterne ressurser som kan være interes
 * [SciKit-Learn](http://scikit-learn.org/stable/)
 * [SciPy](https://www.scipy.org/)
 * [SymPy](http://www.sympy.org/en/index.html)
+* [Pint](https://pypi.python.org/pypi/Pint/)
 * [Pythonkurs fra GoogleDev](https://developers.google.com/edu/python/)
 * [INF-3331 - Forelesninger fra UiO](https://uio-inf3331.github.io/)
 * [nteract - Enkelt grensesnitt for jupyter notebook](https://nteract.io/)
