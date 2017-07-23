@@ -9,3 +9,4 @@ På denne siden finner du en liste over eksterne ressurser som kan være interes
 * [INF-3331 - Forelesninger fra UiO](https://uio-inf3331.github.io/)
 * [nteract - Enkelt grensesnitt for jupyter notebook](https://nteract.io/)
 * [TensorFlow](https://www.tensorflow.org/)
+* [pythonprogramming.net](https://pythonprogramming.net/) - Fin ressurs innen flere temaer.
