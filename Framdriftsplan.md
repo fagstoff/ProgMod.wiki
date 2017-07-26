@@ -1,6 +1,6 @@
 # August
 * Introduksjon til Python og Jupyter
-* [Hello World!](https://github.com/fagstoff/ProgMod/blob/master/Fagtekster/Notebooks/helloWorld.ipynb)
+* [Hello World!](https://github.com/fagstoff/ProgMod/blob/master/Fagtekster/Notebooks/P01%20-%20helloWorld.ipynb)
 
 # September
 * [Variabler](https://github.com/fagstoff/ProgMod/blob/master/Fagtekster/Notebooks/Variabler.ipynb)
