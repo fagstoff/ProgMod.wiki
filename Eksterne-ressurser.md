@@ -1,5 +1,6 @@
 På denne siden finner du en liste over eksterne ressurser som kan være interessante.
 
+Python:
 * [jupyter - python notebook](http://jupyter.org/)
 * [SciKit-Learn](http://scikit-learn.org/stable/)
 * [SciPy](https://www.scipy.org/)
@@ -10,3 +11,7 @@ På denne siden finner du en liste over eksterne ressurser som kan være interes
 * [nteract - Enkelt grensesnitt for jupyter notebook](https://nteract.io/)
 * [TensorFlow](https://www.tensorflow.org/)
 * [pythonprogramming.net](https://pythonprogramming.net/) - Fin ressurs innen flere temaer.
+
+Oppgavesamlinger:
+* [Prolog problems](https://sites.google.com/site/prologsite/prolog-problems) - Mange oppgaver med løsning
+* [Project Euler](https://projecteuler.net/)
