@@ -11,6 +11,7 @@ Python:
 * [nteract - Enkelt grensesnitt for jupyter notebook](https://nteract.io/)
 * [TensorFlow](https://www.tensorflow.org/)
 * [pythonprogramming.net](https://pythonprogramming.net/) - Fin ressurs innen flere temaer.
+* [nbgrader](https://nbgrader.readthedocs.io/en/latest/index.html) - Oppgavesystem basert på Jupyter
 
 Oppgavesamlinger:
 * [Prolog problems](https://sites.google.com/site/prologsite/prolog-problems) - Mange oppgaver med løsning
