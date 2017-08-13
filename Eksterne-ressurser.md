@@ -11,6 +11,7 @@ Python:
 * [nteract - Enkelt grensesnitt for jupyter notebook](https://nteract.io/)
 * [TensorFlow](https://www.tensorflow.org/)
 * [pythonprogramming.net](https://pythonprogramming.net/) - Fin ressurs innen flere temaer.
+* [Pythonhow](http://pythonhow.com/) - Flere ressurser
 * [nbgrader](https://nbgrader.readthedocs.io/en/latest/index.html) - Oppgavesystem basert på Jupyter
 * [Diverse notebooks](https://github.com/mandli/intro-numerical-methods)
 
