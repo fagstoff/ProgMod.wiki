@@ -5,6 +5,7 @@ Python:
 * [SciKit-Learn](http://scikit-learn.org/stable/)
 * [SciPy](https://www.scipy.org/)
 * [SymPy](http://www.sympy.org/en/index.html)
+* [pandas](http://pandas.pydata.org/)
 * [Pint](https://pypi.python.org/pypi/Pint/)
 * [Pythonkurs fra GoogleDev](https://developers.google.com/edu/python/)
 * [INF-3331 - Forelesninger fra UiO](https://uio-inf3331.github.io/)
